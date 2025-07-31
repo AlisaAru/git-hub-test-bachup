@@ -2,3 +2,8 @@ Text Text Text My Line
 Update from git hub 
 
 One more update from document itself
+
+
+Test reset and show example 
+
+Changes to new git branches 
