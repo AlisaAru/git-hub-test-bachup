@@ -7,3 +7,5 @@ One more update from document itself
 Test reset and show example 
 
 Changes to new git branches 
+
+Changes even more to new git branches 
