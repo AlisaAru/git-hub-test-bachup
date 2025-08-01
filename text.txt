@@ -9,3 +9,5 @@ Test reset and show example
 Changes to new git branches 
 
 Changes even more to new git branches 
+
+Conflic resolution, how to add conflic 
